@@ -1,0 +1,1 @@
+{ "expo": { "name": "小克记账本", "slug": "xiaoke-budget", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "automatic", "android": { "package": "com.xiaoke.budget" }, "ios": { "bundleIdentifier": "com.xiaoke.budget" } } }
